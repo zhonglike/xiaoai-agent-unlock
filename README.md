@@ -1,5 +1,7 @@
 # 超级小爱 / 小爱同学 PC 版 —— 设备校验绕过
 
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+
 **中文** | [English](README.en.md)
 
 相比于此项目，我们还是建议您使用小米官方的“小米互联服务”下载时自带的“超级小爱”支持所有Windows客户端
